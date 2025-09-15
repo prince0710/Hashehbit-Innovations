@@ -1,0 +1,45 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: bisque;
+}
+
+
+.calculator {
+  background-color: black;
+  justify-content: center;
+  border: 2px solid white;
+  text-align: center;
+  height: auto;
+  width: 60%;
+  margin: 30% auto;
+}
+
+.first {
+  margin-top: 20px;
+  width: 50px;
+  text-align: center;
+  border: 2px solid black;
+  height: 50px;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  margin-top: 10px;
+  width: 20px
+}
+
+.Button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+} */
